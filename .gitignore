@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# Loot / sensitive working files (keep real target data out of git history)
+loot/
+*.pcap
+*.hash
+*.potfile
+hashcat.potfile
+
+# Logs
+*.log
